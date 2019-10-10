@@ -9,6 +9,7 @@ V.1 Roadmap:
 * display the recipe and allow for copy-pasting
 
 Future versions:
+* allow printing the recipe -> needs formatting
 * add rounded toes
 * add option for an eye of partridge heel
 * calculate the length of the sock according to gauge and repeat size
